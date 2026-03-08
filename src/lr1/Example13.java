@@ -7,11 +7,12 @@ public class Example13 {
         var in = new Scanner(System.in);
 
         System.out.println("Input first number: ");
-        var first = in.nextBigDecimal();
+        var first = in.nextDouble();
         System.out.println("Input second number: ");
-        var second = in.nextBigDecimal();
+        var second = in.nextDouble();
 
-        System.out.println("Sum is " + first.add(second).toPlainString());
+        var sum = first + second;
+        System.out.println("Sum is " + sum);
         in.close();
     }
 }

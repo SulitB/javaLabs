@@ -15,7 +15,7 @@ public class Example8 {
         System.out.println("Input day: ");
         var day = in.nextLine();
 
-        System.out.println("today " + dow + ' ' + month + ' ' + day);
+        System.out.println("today " + dow + ' ' + day + ' ' + month);
         in.close();
     }
 }
